@@ -5,7 +5,8 @@ Software Laboratory antillia.com<br>
 <br>
 This is the first experiment of Image Segmentation for <b>Gallbladder-Cancer</b>,
  based on our 
-TensorFlowFlexUNet (TensorFlow Flexible UNet Image Segmentation Model for Multiclass) 
+ <a href="https://github.com/sarah-antillia/TensorFlow-FlexUNet-Image-Segmentation-Model">
+TensorFlowFlexUNet Model</a> (TensorFlow Flexible UNet Image Segmentation Model for Multiclass) 
 and a 512x512 pixels PNG 
 <a href="https://drive.google.com/file/d/1GnPaJxfX0cAg2Yp30r7jYjpKGVi7Ojot/view?usp=sharing">
 Gallbladder-Cancer-ImageMask-Dataset.zip 
